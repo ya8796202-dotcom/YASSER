@@ -1,7 +1,7 @@
 // server.js — ملف واحد جاهز: سيرفر Node.js/Express + MongoDB + واجهة HTML/CSS/JS مربوطة بالكامل
 // التعليمات:
 // 1) npm init -y
-// 2) npm i express mongoose bcrypt jsonwebtoken cookie-parser cors dotenv
+// 2) npm i express mongoose bcrypt jsonwebtoken cookie-parser cors dotenvز
 // 3) node server.js
 // 4) افتح http://localhost:4000
 
